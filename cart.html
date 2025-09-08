@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><title>Your Cart</title><link rel="stylesheet" href="/css/style.css" /></head>
+<body>
+  <div class="cart-container">
+    <h1>Your Cart</h1>
+    <div id="cart-items"></div>
+    <form action="/order-success" method="POST">
+      <input type="hidden" name="product" id="product-name" />
+      <input type="hidden" name="amount" id="product-amount" />
+      <button type="submit">Proceed to Buy</button>
+    </form>
+  </div>
+  <script src="/js/script.js"></script>
+</body>
+</html>

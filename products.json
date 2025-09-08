@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "Cool Gadget",
+    "price": 499,
+    "image": "/images/product1.jpg",
+    "description": "A sleek and powerful gadget for everyday use."
+  },
+  {
+    "id": 2,
+    "name": "Stylish Headphones",
+    "price": 299,
+    "image": "/images/product2.jpg",
+    "description": "Experience high-quality sound with these stylish headphones."
+  },
+  {
+    "id": 3,
+    "name": "Smartwatch Pro",
+    "price": 199,
+    "image": "/images/product3.jpg",
+    "description": "Stay connected and track your fitness with the Smartwatch Pro."
+  }
+]
+

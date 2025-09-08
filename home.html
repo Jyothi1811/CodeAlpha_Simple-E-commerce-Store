@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Home</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>ShopEase</h1>
+    <nav>
+      <a href="/cart">Cart <span id="cart-count">0</span></a>
+    </nav>
+  </header>
+
+  <div class="product-grid">
+    <div class="product-card">
+      <img src="/images/product1.jpg" alt="Cool Gadget" />
+      <h3>Cool Gadget</h3>
+      <p>₹499</p>
+      <button onclick="addToCart('Cool Gadget', 499)">Add to Cart</button>
+      <a href="/product?name=Cool Gadget&price=499&desc=Sleek and powerful gadget for everyday use.&img=product1.jpg">View Details</a>
+    </div>
+
+    <div class="product-card">
+      <img src="/images/product2.jpg" alt="Wireless Headphones" />
+      <h3>Wireless Headphones</h3>
+      <p>₹999</p>
+      <button onclick="addToCart('Wireless Headphones', 999)">Add to Cart</button>
+      <a href="/product?name=Wireless Headphones&price=999&desc=Noise-cancelling headphones with deep bass.&img=product2.jpg">View Details</a>
+    </div>
+    <!-- Product 3 -->
+<div class="product-card">
+  <img src="/images/product3.jpg" alt="Smart Watch" />
+  <h3>Smart Watch</h3>
+  <p>₹1499</p>
+  <button onclick="addToCart('Smart Watch', 1499)">Add to Cart</button>
+  <a href="/product?name=Smart%20Watch&price=1499&desc=Stylish%20fitness%20tracker%20with%20heart%20rate%20monitor.&img=product3.jpg">View Details</a>
+</div>
+
+<!-- Product 4 -->
+<div class="product-card">
+  <img src="/images/product4.jpg" alt="Bluetooth Speaker" />
+  <h3>Bluetooth Speaker</h3>
+  <p>₹799</p>
+  <button onclick="addToCart('Bluetooth Speaker', 799)">Add to Cart</button>
+  <a href="/product?name=Bluetooth%20Speaker&price=799&desc=Compact%20speaker%20with%20deep%20bass%20and%2010-hour%20battery.&img=product4.jpg">View Details</a>
+</div>
+
+<!-- Product 5 -->
+<div class="product-card">
+  <img src="/images/product5.jpg" alt="Laptop Stand" />
+  <h3>Laptop Stand</h3>
+  <p>₹399</p>
+  <button onclick="addToCart('Laptop Stand', 399)">Add to Cart</button>
+  <a href="/product?name=Laptop%20Stand&price=399&desc=Ergonomic%20aluminum%20stand%20for%20better%20posture.&img=product5.jpg">View Details</a>
+</div>
+  </div>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>
